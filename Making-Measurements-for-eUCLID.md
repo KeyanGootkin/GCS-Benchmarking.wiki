@@ -4,9 +4,9 @@ So you'd like to make a GCS measurement for eUCLID, good luck! Here are the step
 
 You will need to:
 
-1) 
+1) Log into uhurub through kona
 
-2)
+2) create a folder called gcs_outputs in your home directory
 
 3)
 
