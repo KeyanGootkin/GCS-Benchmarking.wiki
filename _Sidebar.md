@@ -2,4 +2,4 @@
 
 ### [GCS](https://github.com/KeyanGootkin/GCS-Benchmarking/wiki/GCS)
 
-### [Repository Contents](https://github.com/KeyanGootkin/GCS-Benchmarking/wiki/Repository_Contents)
+### [Repository Contents](https://github.com/KeyanGootkin/GCS-Benchmarking/wiki/RepositoryContents)
