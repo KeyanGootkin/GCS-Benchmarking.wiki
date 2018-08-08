@@ -3,3 +3,5 @@
 ### [GCS](https://github.com/KeyanGootkin/GCS-Benchmarking/wiki/GCS)
 
 ### [Repository Contents](https://github.com/KeyanGootkin/GCS-Benchmarking/wiki/Repository-Contents)
+
+### [Making Measurements for eUCLID](https://github.com/KeyanGootkin/GCS-Benchmarking/wiki/Making-Measurements-for-eUCLID)
