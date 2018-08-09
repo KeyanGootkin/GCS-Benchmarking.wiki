@@ -6,6 +6,6 @@
 
 ### [Making Measurements for eUCLID](https://github.com/KeyanGootkin/GCS-Benchmarking/wiki/Making-Measurements-for-eUCLID)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Add/Edit Your Home Directory](https://github.com/KeyanGootkin/GCS-Benchmarking/wiki/Add-Edit-Your-Home-Directory)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Edit Your Home Directory](https://github.com/KeyanGootkin/GCS-Benchmarking/wiki/Add-Edit-Your-Home-Directory)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Make Directories](https://github.com/KeyanGootkin/GCS-Benchmarking/wiki/Make-Directories)
