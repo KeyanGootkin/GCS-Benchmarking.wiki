@@ -6,4 +6,4 @@
 
 ### [Making Measurements for eUCLID](https://github.com/KeyanGootkin/GCS-Benchmarking/wiki/Making-Measurements-for-eUCLID)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Directories](https://github.com/KeyanGootkin/GCS-Benchmarking/wiki/Directories)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Make Directories](https://github.com/KeyanGootkin/GCS-Benchmarking/wiki/Make-Directories)
