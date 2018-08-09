@@ -1,4 +1,4 @@
-# Directories
+# Make Directories
 
 Before you make any measurements for eUCLID you will need to set up some directories to store data in.
 
