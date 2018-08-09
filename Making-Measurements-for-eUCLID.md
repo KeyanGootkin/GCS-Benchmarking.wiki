@@ -11,7 +11,7 @@ You will need to:
 
 3) Change your permissions in your home directory
 
-4) Open the GCS CME measurement software and prefix a 0 to the file name
+4) Open the GCS CME measurement software and prepend a 0 to the file name
 
 5) After you make your measurements copy the .rt file from gcs_outputs into your data directory
 
