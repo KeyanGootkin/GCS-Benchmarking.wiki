@@ -22,3 +22,32 @@ In order to actually run the GCS measurement program you will need two .pro file
 cp /home/kgootkin/ne2mass.pro ~/
 cp /home/kgootkin/idl_startup.pro ~/
 ```
+
+#### Edit Your .cshrc File
+
+You will need to edit the .cshrc file in your home directory. To do so type the following command while logged into uhurub.
+
+```bash 
+emacs ~/.cshrc
+```
+
+Once in your .cshrc file add the following lines
+
+```bash
+setenv SECCHI_LZ /service/stereo2/stereo/ins_data/secchi
+setenv SECCHI_BKG /service/stereo2/stereo/backgrounds
+ 
+source /usr/local/ssw/gen/setup/setup.ssw
+```
+
+Next, open your .bashrc file using the following command
+
+```bash
+emacs ~/.bashrc
+```
+
+and make sure that the following line is included
+
+```bash
+export NRL_LIB=$SSW'/soho/lasco'
+```
