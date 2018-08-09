@@ -4,17 +4,28 @@ So you'd like to make a GCS measurement for eUCLID, good luck! Here are the step
 
 You will need to:
 
+1) Add/Edit Your Home Directory
 
-1) Create a folder called gcs_outputs in your home directory
+    * Copy ne2mass.pro and idl_startup.pro to your home directory
 
-2) Inside gcs_outputs make a unique data directory
+    * Edit your .cshrc file
 
-3) Change your permissions in your home directory
+    * Change your permissions in your home directory
 
-4) Open the GCS CME measurement software and prepend a 0 to the file name
+2) Make Directories
 
-5) After you make your measurements copy the .rt file from gcs_outputs into your data directory
+    * Create a folder called gcs_outputs in your home directory
 
-6) Make and use aliases to be able to copy files from uhurub to your local machine
+    * Inside gcs_outputs make a unique data directory
 
-7) Push those measurements to GitHub
+3) Make Measurements
+
+    * Open the GCS CME measurement software and prepend a 0 to the file name
+
+4) Submit Measurements
+
+    * After you make your measurements copy the .rt file from gcs_outputs into your data directory
+
+    * Make and use aliases to be able to copy files from uhurub to your local machine
+
+    * Push those measurements to GitHub
