@@ -13,3 +13,12 @@ cd home/
 #This will set your permissions so that others can copy files from your home directory
 chmod 750 [your username]
 ```
+
+#### Copy ne2mass.pro and idl_startup.pro to Your Home Directory
+
+In order to actually run the GCS measurement program you will need two .pro files. To copy these files into your home directory type the following commands while logged into uhurub.
+
+```bash
+cp /home/kgootkin/ne2mass.pro ~/
+cp /home/kgootkin/idl_startup.pro ~/
+```
