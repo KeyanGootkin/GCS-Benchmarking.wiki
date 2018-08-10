@@ -33,3 +33,51 @@ Create these aliases on your normal laptop (may be difficult for Windows users s
 
 ```bash
 alias scpdata='scp -r [your username]@kona.ccmc.gsfc.nasa.gov:/home/[your username]/data [where you want to store your data]'
+```
+
+#### Submitting to GitHub
+
+After using the aliases created above, you should be able to get your data directory onto your local machine. From here you will need to add your new measurements to this GitHub repository. The best way to do this will be using Git commands. If you are unsure how to get Git commands running on your machine [here is a helpful guide](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git). 
+
+###### Setting Up Your Repository
+
+To set up the repository all you need to do is enter the terminal where you run Git commands and enter the following commands.
+
+```bash
+cd [Path to where the repository should go]
+git clone https://github.com/KeyanGootkin/GCS-Benchmarking.git
+```
+
+This will place a folder called "GCS-Benchmarking" into the directory you choose to cd into. Once this directory is set up, you can change the data section by replacing your old data folder with one that you pull from uhurub.
+
+###### Committing to GitHub
+
+Git will keep track of any changes made to your local copy of the repository, such as adding data. You can check what changes have been made by entering the following command while in GCS-Benchmarking
+
+```bash
+git status
+```
+
+If there are any changes then you will need to "add" them. This prepares them to be committed. After you add them you can still make changes.
+
+```bash
+git add [file name 1] [file name 2] ...
+```
+
+Once you have added all the changes you want to keep, you have to commit. To do this enter the following the command.
+
+```bash
+git commit -m "[some commit message]"
+```
+
+Your commit message should be written in the present tense and describe what changes you are making. For example:
+
+```bash
+git commit -m "Adding data for the 2018-01-23 CME"
+```
+
+The final step is to "push" your commit to GitHub. This final step will add any changes that you made on your local machine to the shared GitHub repository. To push enter the following command.
+
+```bash
+git push origin master
+```
